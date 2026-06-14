@@ -1,4 +1,39 @@
-:root {
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap");
+
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#0A0D14] text-slate-300 font-sans antialiased selection:bg-rose-500/30 selection:text-white;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-serif {
+    font-family: "Playfair Display", serif;
+  }
+
+  font-sans {
+    font-family: "Inter", sans-serif;
+  }
+}
+
+.bg-gradient-glow {
+  background:
+    radial-gradient(
+      circle at 50% -20%,
+      rgba(139, 92, 246, 0.15) 0%,
+      rgba(10, 13, 20, 0) 50%
+    ),
+    radial-gradient(
+      circle at 80% 40%,
+      rgba(244, 63, 94, 0.08) 0%,
+      rgba(10, 13, 20, 0) 40%
+    );
+}
+
+/* :root {
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
@@ -108,4 +143,4 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
-}
+} */
