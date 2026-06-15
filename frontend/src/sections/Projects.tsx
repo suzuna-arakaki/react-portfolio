@@ -2,6 +2,7 @@ import React from "react";
 import BeautySalonImage from "../assets/team-projects/beauty-salon.png";
 import DotAndBoxImage from "../assets/team-projects/dot-and-box.png";
 import PerPartyImage from "../assets/team-projects/petParty.png";
+import { motion } from "motion/react";
 
 interface Project {
   title: string;
@@ -32,7 +33,7 @@ export const Projects: React.FC = () => {
       description:
         "Professional makeup and hairstyle studio website offering customizable beauty services and makeup classes in Vancouver.",
       linkTag:
-        "https://github.com/Cornerstone-CICCC/web-1-final-project-team-four",
+        "https://cornerstone-ciccc.github.io/web-1-final-project-team-four/",
       tags: [
         { name: "HTML", type: "html" },
         { name: "SCSS", type: "scss" },
@@ -69,8 +70,15 @@ export const Projects: React.FC = () => {
   ];
 
   return (
-    <section
+    <motion.section
       id="projects"
+      initial={{ y: 50, opacity: 0 }}
+      whileInView={{ y: 0, opacity: 1 }}
+      // viewport={{ once: true, margin: "-10% 0px" }}
+      transition={{
+        duration: 2,
+        ease: "easeOut",
+      }}
       className="py-24 px-6 md:px-16 max-w-7xl mx-auto space-y-12"
     >
       <div>
@@ -150,6 +158,6 @@ export const Projects: React.FC = () => {
           </div>
         ))}
       </div>
-    </section>
+    </motion.section>
   );
 };

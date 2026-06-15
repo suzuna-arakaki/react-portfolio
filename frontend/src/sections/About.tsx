@@ -10,6 +10,7 @@ import {
   SiFigma,
 } from "react-icons/si";
 import DevPhotoGemini from "../assets/dev-photo-gemini.png";
+import { motion } from "motion/react";
 
 export const About: React.FC = () => {
   const skills = [
@@ -63,43 +64,62 @@ export const About: React.FC = () => {
         </div>
 
         {/* on the right */}
-        <div className="flex-1 space-y-6 max-w-2xl w-full">
-          <div className="inline-block text-[15px] tracking-widest text-orchid uppercase font-sans font-medium">
-            01 / Background & Philosophy
-          </div>
-          <h2 className="text-2xl md:text-4xl text-white font-medium font-serif">
-            Code as Craft
-          </h2>
-          <div className="text-slate-400 text-xs md:text-base font-sans space-y-4 leading-relaxed font-light">
-            <p>
-              I bridge the gap between logical architecture and precise visual
-              identity. Transitioning from a background rooted in human-centric
-              service, I bring an innate understanding of user needs into
-              software engineering—ensuring that every line of code serves a
-              purpose and tells a seamless story.
-            </p>
-            <p>
-              Currently based in Vancouver, I am expanding my boundaries in
-              full-stack architecture. From engineering real-time data flow with
-              Node.js and interactive front-ends to building structured
-              full-stack ecosystems, my focus is always on high-fidelity
-              performance.
-            </p>
-            <p className="italic text-violetAccent font-serif text-base font-normal pl-4 border-l-2 border-orchid/40 text-slate-300">
-              "The goal isn't just to write code that works, but to architect
-              environments that elevate the digital experience."
-            </p>
-          </div>
+        <div className="flex-1 space-y-6 max-w-2xl w-full overflow-hidden">
+          <motion.div
+            initial={{ y: 50, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            // viewport={{ once: true, margin: "-10% 0px" }}
+            transition={{
+              duration: 2,
+              ease: "easeOut",
+            }}
+          >
+            <div className="inline-block text-[15px] tracking-widest text-orchid uppercase font-sans font-medium">
+              01 / Background & Philosophy
+            </div>
+            <h2 className="text-2xl md:text-4xl text-[#fb7185] font-medium font-serif">
+              Code as Craft
+            </h2>
+            <div className="text-slate-400 text-xs md:text-base font-sans space-y-4 leading-relaxed font-light">
+              <p>
+                I bridge the gap between logical architecture and precise visual
+                identity. Transitioning from a background rooted in
+                human-centric service, I bring an innate understanding of user
+                needs into software engineering—ensuring that every line of code
+                serves a purpose and tells a seamless story.
+              </p>
+              <p>
+                Currently based in Vancouver, I am expanding my boundaries in
+                full-stack architecture. From engineering real-time data flow
+                with Node.js and interactive front-ends to building structured
+                full-stack ecosystems, my focus is always on high-fidelity
+                performance.
+              </p>
+              <p className="italic text-violetAccent font-serif text-base font-normal pl-4 border-l-2 border-orchid/40 text-slate-300">
+                "The goal isn't just to write code that works, but to architect
+                environments that elevate the digital experience."
+              </p>
+            </div>
+          </motion.div>
         </div>
       </div>
 
       {/* bottom area */}
-      <div className="space-y-12">
+      <motion.div
+        initial={{ y: 50, opacity: 0 }}
+        whileInView={{ y: 0, opacity: 1 }}
+        // viewport={{ once: true, margin: "-10% 0px" }}
+        transition={{
+          duration: 2,
+          ease: "easeOut",
+        }}
+        className="space-y-12"
+      >
         <div className="space-y-2">
           <div className="text-[15px] tracking-widest text-violetAccent uppercase font-sans font-medium">
             02 / Technical Ecosystem
           </div>
-          <h3 className="text-xl md:text-4xl text-white font-serif font-medium">
+          <h3 className="text-xl md:text-4xl text-[#fb7185] font-serif font-medium">
             Strategic Competencies
           </h3>
           <p className="text-slate-500 text-base font-sans max-w-xl">
@@ -122,14 +142,14 @@ export const About: React.FC = () => {
                 <div className="text-base font-sans font-medium text-white group-hover:text-orchid transition-colors">
                   {skill.name}
                 </div>
-                <div className="text-[15px] font-sans text-slate-500 font-light truncate max-w-140px">
+                <div className="text-[13px] font-sans text-slate-500 font-light truncate max-w-140px">
                   {skill.desc}
                 </div>
               </div>
             </div>
           ))}
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 };

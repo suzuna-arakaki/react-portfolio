@@ -38,7 +38,7 @@ export const Contact: React.FC = () => {
       <div className="bg-[#0D111A] border border-white/5 rounded-2xl p-8 md:p-12 flex flex-col lg:flex-row gap-12 justify-between items-center">
         {/* left content */}
         <div className="flex-1 space-y-6 max-w-md w-full">
-          <h2 className="text-3xl md:text-4xl text-white font-serif font-medium leading-tight">
+          <h2 className="text-3xl md:text-4xl text-[#fb7185] font-serif font-medium leading-tight">
             Let's craft your{" "}
             <span className="italic text-orchid font-normal">next story</span>.
           </h2>
@@ -141,7 +141,7 @@ export const Contact: React.FC = () => {
             <button
               type="submit"
               disabled={status === "sending"}
-              className="w-full bg-orchid hover:bg-orchid-600 disabled:bg-slate-700 text-white font-medium py-3 rounded transition-colors tracking-wide text-xs uppercase"
+              className="bg-[#fb7185] w-full hover:bg-[#FFB2B9] disabled:bg-slate-700 text-white font-medium py-3 rounded transition-colors tracking-wide text-xs uppercase"
             >
               {status === "sending" ? "Sending..." : "Send Inquiry"}
             </button>
